@@ -1,0 +1,12 @@
+.gallery {
+  padding: 60px 20px;
+}
+.gallery-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.gallery-grid img {
+  width: calc(33% - 10px);
+  border-radius: 8px;
+}

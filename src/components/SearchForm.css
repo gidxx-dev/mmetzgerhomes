@@ -1,0 +1,10 @@
+.search-form {
+  padding: 60px 20px;
+  background: #f8f8f8;
+}
+.search-form form {
+  display: grid;
+  grid-gap: 10px;
+  max-width: 600px;
+  margin: auto;
+}

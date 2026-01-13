@@ -1,0 +1,83 @@
+.listings-section {
+  padding: 80px 20px;
+  background: #fefefe;
+  text-align: center;
+}
+
+.listings-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.listings-section h2 {
+  font-size: 2.2rem;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.listings-intro {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+/* Grid */
+.listings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.listing-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.listing-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.listing-card:hover img {
+  transform: scale(1.05);
+}
+
+.listing-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  padding: 15px;
+  text-align: left;
+  transition: background 0.3s ease;
+}
+
+.listing-overlay p {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.listing-overlay span {
+  display: block;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.listing-overlay .price {
+  color: #b48b5a;
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .listing-overlay {
+    font-size: 0.9rem;
+  }
+}
